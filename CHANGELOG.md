@@ -1,5 +1,16 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.21.0 — anti-coupure et relance du direct
+
+- **Une chaîne que le fournisseur ferme repart toute seule.** Certains serveurs ferment la chaîne comme un fichier qui se termine : l'image restait figée, sans son, jusqu'à un changement de chaîne. Zaphir la rouvre maintenant aussitôt, pendant que l'image continue ; si elle s'arrête quand même, il réessaie, puis affiche « … ne répond pas » avec « Réessayer » au lieu d'une image figée.
+- **Bouton « Anti-coupure » dans le menu de la chaîne** (OK sur l'image, bouton chronomètre à côté de la qualité) : Désactivée, 3 s ou 6 s de réserve.
+  - La chaîne démarre une fois la réserve chargée, puis est lue ce temps-là après le direct : une coupure plus courte que la réserve ne se voit plus, et la réouverture d'une chaîne fermée par le serveur non plus.
+  - Le choix vaut pour cette chaîne seulement et reste gardé ; les autres chaînes gardent un changement de chaîne immédiat.
+  - Le bouton affiche « 3 s » ou « 6 s » quand la réserve est active ; le panneau montre ce qu'elle contient en ce moment.
+- **Le panneau des réglages de lecture** fait défiler ses onglets jusqu'à celui qui est ouvert, et ses explications tiennent sur deux lignes.
+
+**English — 0.21.0:** a live channel closed by the provider now restarts on its own instead of freezing on its last picture. New "Anti-dropout" button in the channel menu: a 3 or 6-second reserve for that channel only, which hides short dropouts (the channel starts that much later and plays that much behind live).
+
 ## 0.20.0 — EPGShare par pays
 
 - **Réglages › Chaînes TV › Guide des programmes › « EPGShare par pays » :** une liste à cocher des guides de [EPGShare](https://epgshare01.online), un fichier par pays : France, Belgique, Suisse, Luxembourg, Canada, Royaume-Uni, Irlande, États-Unis, Allemagne, Autriche, Italie, Espagne, Portugal, Pays-Bas, Turquie, Émirats, Arabie saoudite, Égypte, ainsi qu'Al Jazeera et beIN.

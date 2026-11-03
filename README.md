@@ -10,7 +10,7 @@ Zaphir (by dat00u, anciennement Dat00u) est un lecteur IPTV gratuit et sans publ
 
 **Essayer sans abonnement :** sur l'écran de connexion, « Essayer sans abonnement » ouvre une démo de chaînes gratuites (France, infos, monde arabe). Elles viennent de la liste publique [Free-TV/IPTV](https://github.com/Free-TV/IPTV), qui ne recense que des chaînes gratuites et légales ; Zaphir n'en héberge aucune.
 
-Version disponible : **0.20.0 · Android 8 et suivants · Français, English, العربية**. [Télécharger l'APK signée](https://github.com/dat00udev-sys/dat00u-distribution/releases/download/v0.20.0/Zaphir-0.20.0.apk). Aucun compte GitHub n'est nécessaire.
+Version disponible : **0.21.0 · Android 8 et suivants · Français, English, العربية**. [Télécharger l'APK signée](https://github.com/dat00udev-sys/dat00u-distribution/releases/download/v0.21.0/Zaphir-0.21.0.apk). Aucun compte GitHub n'est nécessaire.
 
 [Installer l'application](INSTALLATION.md) · [Nouveautés](CHANGELOG.md)
 
@@ -19,7 +19,7 @@ Version disponible : **0.20.0 · Android 8 et suivants · Français, English, ا
 | Écran | À quoi il sert |
 |---|---|
 | Accueil | Reprendre un film ou un épisode, retrouver favoris et chaînes récentes. |
-| TV | Parcourir les chaînes par dossier ; en plein écran, Retour ouvre la liste des chaînes par-dessus l'image, puis la liste des dossiers : on change de chaîne ou de dossier sans quitter l'image. Le programme en cours s'affiche sous chaque chaîne et dans son menu : il vient du serveur Xtream ou du guide indiqué par la liste (XMLTV), et un guide public (XMLTV Fr, EPGShare par pays) peut être ajouté dans les réglages. Les logos des chaînes sont trouvés automatiquement, et une chaîne proposée en plusieurs qualités n'a qu'une tuile. En plein écran, une barre discrète montre la chaîne, sa qualité et les chaînes voisines, même sans guide des programmes. |
+| TV | Parcourir les chaînes par dossier ; en plein écran, Retour ouvre la liste des chaînes par-dessus l'image, puis la liste des dossiers : on change de chaîne ou de dossier sans quitter l'image. Le programme en cours s'affiche sous chaque chaîne et dans son menu : il vient du serveur Xtream ou du guide indiqué par la liste (XMLTV), et un guide public (XMLTV Fr, EPGShare par pays) peut être ajouté dans les réglages. Les logos des chaînes sont trouvés automatiquement, et une chaîne proposée en plusieurs qualités n'a qu'une tuile. En plein écran, une barre discrète montre la chaîne, sa qualité et les chaînes voisines, même sans guide des programmes. Une chaîne qui coupe : le bouton « Anti-coupure » de son menu la lit 3 ou 6 secondes après le direct pour masquer les coupures, et une chaîne fermée par le fournisseur repart toute seule. |
 | Films et Séries | Dossiers en liste ou en mosaïque, fiches avec saisons et épisodes, reprise de lecture. |
 | Favoris | Vos chaînes, films et séries préférés au même endroit. |
 | Recherche | Une chaîne, un film, une série ou un acteur : les meilleurs résultats d'abord, une rangée par type. |
