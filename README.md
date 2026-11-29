@@ -10,7 +10,9 @@ Zaphir (by dat00u, anciennement Dat00u) est un lecteur IPTV gratuit et sans publ
 
 **Essayer sans abonnement :** sur l'écran de connexion, « Essayer sans abonnement » ouvre une démo de chaînes gratuites (France, infos, monde arabe). Elles viennent de la liste publique [Free-TV/IPTV](https://github.com/Free-TV/IPTV), qui ne recense que des chaînes gratuites et légales ; Zaphir n'en héberge aucune.
 
-Version disponible : **0.21.0 · Android 8 et suivants · Français, English, العربية**. [Télécharger l'APK signée](https://github.com/dat00udev-sys/dat00u-distribution/releases/download/v0.21.0/Zaphir-0.21.0.apk). Aucun compte GitHub n'est nécessaire.
+Version disponible : **0.22.0 · Android 8 et suivants · Français, English, العربية**. [Télécharger l'APK signée](https://github.com/dat00u/zaphir/releases/download/v0.22.0/Zaphir-0.22.0.apk). Aucun compte GitHub n'est nécessaire.
+
+**Vous aviez déjà Zaphir ou Dat00u (0.21.0 ou avant) ?** La version 0.22.0 est signée avec une nouvelle clé : désinstallez d'abord l'ancienne application, puis installez la nouvelle. La désinstallation efface les sources, favoris et réglages : notez l'adresse et les identifiants de vos sources avant.
 
 [Installer l'application](INSTALLATION.md) · [Nouveautés](CHANGELOG.md)
 
@@ -38,7 +40,7 @@ Elle n'envoie aucune donnée personnelle, n'affiche aucune publicité et ne fait
 
 ## Télécharger et mettre à jour
 
-Les APK signées sont dans les [Releases](https://github.com/dat00udev-sys/dat00u-distribution/releases).
+Les APK signées sont dans les [Releases](https://github.com/dat00u/zaphir/releases).
 
 L'application vous prévient elle-même quand une nouvelle version est disponible. Installez-la **sans désinstaller** : vos sources, favoris et réglages sont conservés.
 

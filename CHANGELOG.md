@@ -1,5 +1,13 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.22.0 — nouvelle adresse et nouvelle signature
+
+- **Nouvelle adresse :** Zaphir est publié sur [dat00u.github.io/zaphir](https://dat00u.github.io/zaphir) ; sur TV, tapez cette adresse dans Downloader.
+- **Nouvelle signature :** cette version ne s'installe pas par-dessus la 0.21.0 ou une version plus ancienne. Désinstallez d'abord l'ancienne application, puis installez celle-ci. La désinstallation efface les sources, favoris et réglages : notez l'adresse et les identifiants de vos sources avant.
+- Les versions suivantes s'installeront de nouveau par-dessus, sans rien perdre.
+
+**English — 0.22.0:** new address (dat00u.github.io/zaphir) and new signature. This version does not install over 0.21.0 or older: uninstall the old app first (write down your sources before, they are erased), then install this one.
+
 ## 0.21.0 — anti-coupure et relance du direct
 
 - **Une chaîne que le fournisseur ferme repart toute seule.** Certains serveurs ferment la chaîne comme un fichier qui se termine : l'image restait figée, sans son, jusqu'à un changement de chaîne. Zaphir la rouvre maintenant aussitôt, pendant que l'image continue ; si elle s'arrête quand même, il réessaie, puis affiche « … ne répond pas » avec « Réessayer » au lieu d'une image figée.
