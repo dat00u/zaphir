@@ -1,5 +1,17 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.23.0 — organiser les chaînes
+
+- **Nouveau bouton « Organiser »** en haut des dossiers de la rubrique TV. Chaque choix se coche ou se décoche, s'applique tout de suite, et se combine avec les autres ; tout décoché, vous gardez les dossiers et l'ordre de votre fournisseur.
+  - **Classer les chaînes par nom :** Zaphir range lui-même les chaînes. En français et en arabe : par thème (Sport, Infos, Enfants, Musique, Religion, Cinéma et séries, Découverte), les chaînes arabes sans thème par pays (Tunisie, Maroc, Algérie, Égypte…), et un dossier à part pour une marque qui a beaucoup de chaînes (beIN Sports). Pour les autres pays : un seul dossier par pays, sous son nom. Chaque chaîne n'apparaît qu'une fois, et les marques ajoutées par le fournisseur devant les noms sont retirées.
+  - **Regrouper par région :** France, Arabe, Europe, Amériques, Asie, Afrique, Océanie ; vous choisissez l'ordre des régions.
+  - **Dossiers de A à Z** et **chaînes de A à Z.**
+  - **Regrouper les qualités** se règle maintenant ici, et plus dans les réglages.
+- **Les dossiers ne perdent plus leur nom.** Quand un serveur refusait la demande des dossiers, ils s'appelaient tous « Autres » jusqu'au rafraîchissement suivant. Zaphir redemande maintenant les dossiers, et garde à défaut les noms déjà connus.
+- Le classement par nom s'appuie sur les noms des chaînes et des dossiers de votre fournisseur : selon la liste, certaines chaînes iront dans « Divers » ou « Général ».
+
+**English — 0.23.0:** new "Organise" button above the folders of the TV page. File channels by name (French and Arabic channels by theme, country and brand; one folder per country elsewhere), group folders by region, sort folders and channels from A to Z; "Group qualities" moved there from the settings. Each choice can be switched on or off and they combine; with nothing ticked you keep your provider's folders. Folders no longer all become "Other" when the server refuses the folder request.
+
 ## 0.22.0 — nouvelle adresse et nouvelle signature
 
 - **Nouvelle adresse :** Zaphir est publié sur [dat00u.github.io/zaphir](https://dat00u.github.io/zaphir) ; sur TV, tapez cette adresse dans Downloader.
