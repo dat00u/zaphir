@@ -1,5 +1,16 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.24.0 — toutes vos chaînes, rangées comme chez votre fournisseur
+
+- **Plus aucune chaîne perdue.** Quand votre fournisseur range une même chaîne dans plusieurs dossiers (WATANIA 1 dans « Maghreb » et dans « Tunisie »), Zaphir n'en gardait qu'un : certains dossiers semblaient presque vides. Chaque chaîne apparaît maintenant dans tous ses dossiers.
+- **Les dossiers de votre fournisseur, dans son ordre.** Le classement par nom et les régions de la 0.23.0 sont retirés. L'ordre des dossiers se règle comme avant dans Réglages › Chaînes TV.
+- **Choisir les dossiers affichés.** Au-dessus des dossiers, une barre reprend les préfixes de votre liste (FR, AR, EU…) et « Autres » : cochez-en un ou plusieurs (par exemple FR et AR) pour ne voir que ces dossiers. La fenêtre « Organiser » propose le même choix, et les dossiers sans préfixe un par un. Le choix est gardé ; une liste sans préfixes reste telle quelle.
+- **Le zapping reste dans vos dossiers.** ↑ / ↓ passent d'une chaîne à l'autre, puis au dossier affiché suivant ; jamais dans un dossier que vous avez masqué. Le bandeau annonce la chaîne suivante.
+- **Zapper dans une recherche.** Une chaîne lancée depuis la recherche zappe parmi les résultats (« bein » : les chaînes beIN). OK pendant la lecture propose « Recherche » ou « Dossier », au choix.
+- **Des noms de chaînes plus propres.** Les lignes de titre que certains fournisseurs mettent dans leurs dossiers (« ***** CHAINES SPORT ***** ») ne sont plus des chaînes, et les marques devant les noms (« |NO| », « UK| ») sont retirées ; la recherche les trouve toujours.
+
+**English — 0.24.0:** channels the provider files in several folders now show in all of them (some folders looked almost empty). The provider's folders and order are kept (the 0.23.0 filing by name and regions are removed). A bar above the folders lets you show only some tags (FR, AR, EU…, several at a time, and "Others"); "Organise" offers the same choice. Zapping stays inside the folders shown, then goes on to the next one; from a search, it goes through the results or the folder, as you choose. Title lines are no longer channels, and provider marks are removed from channel names.
+
 ## 0.23.0 — organiser les chaînes
 
 - **Nouveau bouton « Organiser »** en haut des dossiers de la rubrique TV. Chaque choix se coche ou se décoche, s'applique tout de suite, et se combine avec les autres ; tout décoché, vous gardez les dossiers et l'ordre de votre fournisseur.
