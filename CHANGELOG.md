@@ -1,5 +1,17 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.25.0 — les mêmes fonctions partout, un guide plus juste
+
+- **Téléphone et tablette comme la TV.** Le bouton « Organiser » et le choix des dossiers affichés (FR, AR, EU…, plusieurs à la fois, « Autres ») sont sur la page des dossiers et dans la fenêtre « Choisir un dossier ». Lancée depuis une recherche, une chaîne zappe dans les résultats ou dans son dossier, au choix.
+- **Moins de boutons sous l'image sur téléphone :** une seule rangée fine (Chaînes, Programme, le dossier).
+- **Liste des chaînes en plein écran** (TV, tablette en paysage) **plus transparente**, l'image reste visible derrière ; les noms des chaînes et des dossiers s'affichent en entier, sur deux lignes.
+- **« Organiser »** commence par Regrouper les qualités et Chaînes de A à Z, puis les dossiers affichés.
+- **Plus de programme d'un autre pays sur une chaîne.** Certains fournisseurs donnent aux beIN arabes le guide des beIN français : Zaphir ne l'affiche plus, que le guide vienne du serveur ou d'un guide public.
+- **Reconnexion désactivée par défaut.** Quand une chaîne coupe, « ne répond pas » s'affiche tout de suite avec « Réessayer » ; le nombre d'essais se règle dans Réglages › Lecture.
+- La liste des dossiers revient en haut quand vous changez les dossiers affichés.
+
+**English — 0.25.0:** "Organise" and the choice of folders shown on phones and tablets too, with a single row of buttons under the picture. Full-screen channel list more see-through, with full names. "Organise" starts with grouping and sorting. A channel no longer shows another country's programmes (Arabic beIN given the French guide). Reconnecting is off by default (Settings › Play).
+
 ## 0.24.0 — toutes vos chaînes, rangées comme chez votre fournisseur
 
 - **Plus aucune chaîne perdue.** Quand votre fournisseur range une même chaîne dans plusieurs dossiers (WATANIA 1 dans « Maghreb » et dans « Tunisie »), Zaphir n'en gardait qu'un : certains dossiers semblaient presque vides. Chaque chaîne apparaît maintenant dans tous ses dossiers.
