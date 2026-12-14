@@ -1,5 +1,13 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.26.1 — un zapping de nouveau instantané
+
+- **Un appui sur ↑ ou ↓ change de chaîne tout de suite**, comme avant la 0.26.0 (qui attendait un peu avant de lancer la chaîne).
+- **Garder ↑ ou ↓ appuyé** fait défiler les noms des chaînes dans le bandeau ; la chaîne affichée démarre quand vous relâchez la touche.
+- **Dans la liste des chaînes sur l'image, ↓ en bas de la liste ne change plus de chaîne** : seul OK lance une chaîne.
+
+**English — 0.26.1:** zapping is instant again (one press, one channel at once); holding ↑ or ↓ goes through the names and the channel starts on release. In the channel list over the picture, ↓ at the bottom no longer changes the channel without OK.
+
 ## 0.26.0 — un zapping plus simple, des sources modifiables
 
 - **Le zapping reste dans le dossier.** Après la dernière chaîne, ↓ revient à la première du même dossier (et ↑ sur la première va à la dernière) : plus de saut vers un autre dossier.
