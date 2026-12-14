@@ -1,5 +1,16 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.26.0 — un zapping plus simple, des sources modifiables
+
+- **Le zapping reste dans le dossier.** Après la dernière chaîne, ↓ revient à la première du même dossier (et ↑ sur la première va à la dernière) : plus de saut vers un autre dossier.
+- **Les chaînes sont numérotées 1, 2, 3… dans chaque dossier**, dans le bandeau et dans la liste plein écran, au lieu des numéros du fournisseur (qui avaient des trous).
+- **Zapping plus rapide.** Le bandeau suit chaque appui tout de suite, et la chaîne démarre quand vous vous arrêtez (OK la lance aussitôt, Retour annule). Garder ↑ ou ↓ appuyé fait défiler les chaînes.
+- **Modifier une source.** Réglages › Sources : un bouton « Modifier » change le nom, l'adresse, l'identifiant ou le mot de passe (le code d'accès est demandé s'il existe). La source en cours est vérifiée avant d'être enregistrée.
+- **Voir le mot de passe en le tapant**, avec le bouton œil à côté du champ.
+- **Réglages et favoris gardés** quand le mot de passe de votre abonnement change (avant, tout repartait de zéro). Après un changement d'adresse fait avec « Modifier », ils suivent aussi.
+
+**English — 0.26.0:** zapping stays in the folder and goes around it; channels are numbered 1, 2, 3… in each folder. Faster zapping: the banner follows each press and the channel starts when you stop (OK starts it at once, Back cancels); hold ↑ or ↓ to go through the channels. Sources can be edited (Settings › Sources › Edit), with an eye button to see the password. Settings and favourites are kept when the subscription's password changes.
+
 ## 0.25.0 — les mêmes fonctions partout, un guide plus juste
 
 - **Téléphone et tablette comme la TV.** Le bouton « Organiser » et le choix des dossiers affichés (FR, AR, EU…, plusieurs à la fois, « Autres ») sont sur la page des dossiers et dans la fenêtre « Choisir un dossier ». Lancée depuis une recherche, une chaîne zappe dans les résultats ou dans son dossier, au choix.
