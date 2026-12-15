@@ -1,5 +1,20 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.27.0 — le guide des beIN arabes, un affichage plus net
+
+- **Le guide des beIN arabes et d'Alkass.** Les matchs en cours et à venir s'affichent sur beIN 1 à 9, HD+, Extra, English, French et Alkass. À activer une fois : Réglages › Chaînes TV › EPGShare par pays › beIN.
+- **Un guide pour plus de chaînes :** « TF1 [SD] », par exemple, reçoit le guide de TF1 même quand le fournisseur n'y a rien associé. Les guides qui n'existent plus sont retirés.
+- **Accueil :** le programme en cours sous chaque chaîne ; la page ne saute plus quand les films arrivent ; sans films ni séries, une rangée par dossier.
+- **Page TV :** les noms des chaînes sur deux lignes et les préfixes (FR, AR…) tous visibles. L'élément sélectionné est net : un voile l'assombrissait.
+- **Retour et zapping** restent dans le dossier affiché, même si vous ne l'avez pas choisi vous-même.
+- **« En différé » ne s'affiche plus à tort** sur une chaîne regardée en direct. Pendant une reconnexion, le nom de la chaîne est indiqué. En pause, tous les boutons du lecteur restent visibles.
+- **Grosses listes M3U :** jusqu'à 150 Mo (48 avant). Si la liste dépasse la mémoire de l'appareil, les chaînes et les films sont gardés, sans les séries, et un message le dit.
+- **Sécurité :** les fichiers temporaires sont chiffrés et le guide gardé sur l'appareil ne contient plus d'adresse.
+- **Contenu adulte** mieux reconnu, dans plusieurs langues (il reste masqué par défaut).
+- **Démo :** les chaînes qui n'étaient que des pages web sont retirées.
+
+**English — 0.27.0:** guide for the Arabic beIN channels and Alkass (turn it on once: Settings › TV channels › EPGShare by country › beIN); more channels matched by name. Programme on air on the home page, which no longer jumps; channel names on two lines, every prefix visible, a clearer selection. Back and zapping stay in the folder shown. "Time-shifted" no longer shown by mistake; a channel reconnecting is named. M3U lists up to 150 MB. Temporary files encrypted, no address kept in the guide's copy. Adult content better recognised. Demo without the channels that were only web pages.
+
 ## 0.26.1 — un zapping de nouveau instantané
 
 - **Un appui sur ↑ ou ↓ change de chaîne tout de suite**, comme avant la 0.26.0 (qui attendait un peu avant de lancer la chaîne).
