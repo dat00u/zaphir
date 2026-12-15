@@ -1,5 +1,14 @@
 # Nouveautés de Zaphir (anciennement Dat00u)
 
+## 0.27.1 — les bonnes heures dans le guide
+
+- **beIN et Alkass :** les programmes du guide EPGShare s'affichaient 2 heures trop tard. Ils sont maintenant à l'heure de votre appareil, été comme hiver.
+- **France 2, 3, 4, 5, Arte, France Info, La 1ère, Slash et France TV Docs :** dans le guide France d'EPGShare, leurs programmes pouvaient s'afficher 1 heure trop tôt. C'est corrigé.
+- Le guide se télécharge de nouveau une fois après la mise à jour : rien à faire.
+- **Page TV :** les préfixes (FR, AR…) reviennent sur une seule ligne, pour laisser plus de place aux dossiers.
+
+**English — 0.27.1:** guide times fixed: beIN and Alkass programmes (EPGShare) were shown 2 hours late, and a few French channels could be 1 hour early. The guide is downloaded again once after the update. On the TV page, the prefixes are back on a single line.
+
 ## 0.27.0 — le guide des beIN arabes, un affichage plus net
 
 - **Le guide des beIN arabes et d'Alkass.** Les matchs en cours et à venir s'affichent sur beIN 1 à 9, HD+, Extra, English, French et Alkass. À activer une fois : Réglages › Chaînes TV › EPGShare par pays › beIN.
